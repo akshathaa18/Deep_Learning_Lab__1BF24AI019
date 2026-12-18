@@ -1,6 +1,5 @@
 # Deep Learning Lab
 
-This repository contains Python implementations and experiment notes for Deep Learning laboratory topics.
 
 ## Repository structure
 
